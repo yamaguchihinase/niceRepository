@@ -1,1 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="400mを中心に陸上競技の魅力やトレーニングを紹介するサイトです。">
+  <title>400m Sprint | 陸上競技の魅力</title>
+  <link rel="stylesheet" href="mystyle.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">400m <span>SPRINT</span></a>
+    <nav aria-label="メインメニュー">
+      <a href="#about">400mとは</a>
+      <a href="#training">トレーニング</a>
+      <a href="#gallery">ギャラリー</a>
+    </nav>
+  </header>
 
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">TRACK AND FIELD</p>
+        <h1>400m SPRINT</h1>
+        <p class="hero-lead">スピードと持久力。その両方でゴールを目指す。</p>
+        <a class="primary-link" href="#about">400mの魅力を見る</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">ABOUT 400M</p>
+        <h2>400mとは？</h2>
+      </div>
+      <div class="about-grid">
+        <img class="feature-image"
+          src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1200&q=85"
+          alt="陸上競技場のトラック">
+        <div class="about-copy">
+          <p>400m走は、陸上競技のトラックを1周する短距離種目です。高いスピードを保ちながら、最後まで走り切る力が求められます。</p>
+          <p>レースでは、スタートからの加速、前半のスピード、後半の粘りが大切です。自分に合ったペース配分を見つけることも、400mの面白さです。</p>
+          <div class="fact"><strong>400m</strong><span>トラック1周</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="training">
+      <div class="section-heading">
+        <p class="eyebrow">TRAINING</p>
+        <h2>トレーニングのポイント</h2>
+        <p class="section-intro">400mでは、さまざまな力をバランスよく高めることが大切です。</p>
+      </div>
+      <div class="training-cards">
+        <article class="training-card">
+          <span class="card-number">01</span>
+          <h3>スタート・加速</h3>
+          <p>最初の数歩でスムーズに加速し、スピードに乗る動きを身につけます。</p>
+        </article>
+        <article class="training-card">
+          <span class="card-number">02</span>
+          <h3>スピード</h3>
+          <p>速い動きを身につけ、レース前半で力を発揮できるようにします。</p>
+        </article>
+        <article class="training-card">
+          <span class="card-number">03</span>
+          <h3>スピード持久力</h3>
+          <p>疲れてきてもフォームを意識し、最後まで走り切る力を養います。</p>
+        </article>
+      </div>
+      <div class="message-panel">
+        <p id="message" aria-live="polite">ボタンを押すと、400mのワンポイントが表示されます。</p>
+        <button id="tip-button" type="button">ワンポイントを見る</button>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">GALLERY</p>
+        <h2>陸上競技の風景</h2>
+        <p class="section-intro">走ることの楽しさや、競技場の雰囲気を写真で紹介します。</p>
+      </div>
+      <div class="gallery-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=85" alt="トラックを走るランナー">
+          <figcaption>全力で走る</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=85" alt="屋外でランニングする人">
+          <figcaption>日々のトレーニング</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1502904550040-7534597429ae?auto=format&fit=crop&w=900&q=85" alt="スポーツをする人の足元">
+          <figcaption>走りを支える一歩</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>400m SPRINT</p>
+    <small>Track and Field - The joy of running.</small>
+  </footer>
+</body>
+</html>
